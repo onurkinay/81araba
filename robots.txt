@@ -1,0 +1,5 @@
+# robots.txt
+User-agent: *
+Disallow: /arac.php?id=*
+Disallow: /cgi-bin/
+Sitemap: http://www.81araba.com/sitemap.xml
